@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>صدور فاکتور</title>
+<meta name="claude:search" content="اپ صدور فاکتور فروشگاه لوازم یدکی با هدر آبی مشخصات فروشگاه، کارت مشتری، جدول کالا با تعداد و واحد و قیمت به ریال، و نوار پایین برای ذخیره و تاریخچه. طراحی فارسی راست‌چین مثل اپ‌های فاکتور موبایلی.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#fff;--cd:#f0f3f7;--hd:#2a5a80;--bd:#dde3ea;--tx:#1d2733;--mut:#7a8794;--ac:#2a7fd4;--dg:#e5484d;--dgbg:#fdecec;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#13181d;--cd:#1d252d;--hd:#24506f;--bd:#2f3a45;--tx:#e8edf2;--mut:#93a0ad;--ac:#5aa6f0;--dg:#f07b80;--dgbg:#3a2022}}
+:root[data-theme="dark"]{--bg:#13181d;--cd:#1d252d;--hd:#24506f;--bd:#2f3a45;--tx:#e8edf2;--mut:#93a0ad;--ac:#5aa6f0;--dg:#f07b80;--dgbg:#3a2022}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.7 Vazirmatn,Tahoma,sans-serif;max-width:560px;margin-inline:auto;padding:12px 12px calc(84px + env(safe-area-inset-bottom,0px))}
+h1{text-align:center;font-size:22px;margin:6px 0 14px}
+.hd{background:var(--hd);color:#fff;border-radius:22px;padding:16px;display:flex;gap:12px;align-items:center;cursor:pointer}
+.hd .tx{flex:1;font-size:13px;line-height:1.9}.hd b{font-size:17px;display:block}
+.logo{width:84px;height:84px;border-radius:50%;border:3px solid #e6b800;color:#e6b800;display:flex;align-items:center;justify-content:center;font:800 26px/1 Arial,sans-serif;letter-spacing:1px;text-align:center;flex:none}
+.card{background:var(--cd);border-radius:22px;padding:14px;margin-top:12px}
+.f{display:flex;align-items:center;gap:8px;margin:4px 0}.f span{color:var(--tx);white-space:nowrap}
+input{font:inherit;color:var(--tx);background:transparent;border:0;outline:0;width:100%;min-width:0;padding:6px 4px}
+.f input::placeholder,td input::placeholder{color:var(--mut)}
+.sep{border-top:1px solid var(--bd);margin:8px 0}
+.tbl{border:1px solid var(--bd);border-radius:16px;margin-top:12px;overflow:hidden}
+.g{display:grid;grid-template-columns:2.6fr .7fr .8fr 1.5fr 1.5fr 22px;border-bottom:1px solid var(--bd)}
+.g>*{border-inline-start:1px solid var(--bd);padding:2px 4px;font-size:13px;min-width:0;display:flex;align-items:center}
+.g>*:first-child{border:0}
+.g.h>*{color:var(--mut);padding:8px 4px}
+.g input{font-size:13px;padding:8px 2px}
+.x{background:none;border:0;color:var(--mut);font-size:16px;cursor:pointer;padding:0}
+.sum{display:flex;justify-content:space-between;padding:10px 6px;font-size:14px}
+.sum.t{font-weight:700;font-size:17px;border-top:1px solid var(--bd)}
+.bar{position:fixed;bottom:0;left:0;right:0;background:var(--cd);border-top:1px solid var(--bd);padding:8px 14px calc(8px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:10px;max-width:560px;margin:auto}
+.bar .nm{flex:1;color:var(--ac);font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar button{background:none;border:0;color:var(--tx);font-size:26px;cursor:pointer;padding:4px 10px}
+.bar .pl{color:var(--ac);font-size:30px}
+.btn{width:100%;font:inherit;padding:10px;border-radius:12px;border:1px solid var(--bd);background:var(--bg);color:var(--ac);margin-top:10px;cursor:pointer}
+.row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--bd)}
+.row small{color:var(--mut)}.row button{font:inherit;border:1px solid var(--bd);background:var(--bg);color:var(--ac);border-radius:10px;padding:6px 12px;cursor:pointer}
+.hide{display:none}
+.gear{position:absolute;inset-inline-end:0;top:4px;background:none;border:0;font-size:26px;color:var(--tx);cursor:pointer}
+#set input{border-bottom:1px solid var(--bd)}
+:root{--glow:#d6e6fa;--cd2:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--glow:#1b3550;--cd2:#27323d}}
+:root[data-theme="dark"]{--glow:#1b3550;--cd2:#27323d}
+body{background:radial-gradient(120% 55% at 50% 0,var(--glow),var(--bg) 70%) fixed,var(--bg);padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))}
+h1{text-shadow:0 4px 10px rgba(40,90,150,.28)}
+.hd{position:relative;overflow:hidden;background:linear-gradient(145deg,#3b78a8,#215078 55%,#173a58);box-shadow:0 18px 26px -12px rgba(20,60,100,.6),inset 0 2px 0 rgba(255,255,255,.28),inset 0 -6px 10px rgba(0,0,0,.25)}
+.hd::after{content:"";position:absolute;inset:0 0 55% 0;background:linear-gradient(rgba(255,255,255,.2),transparent);pointer-events:none}
+.logo{background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.2),transparent 60%);box-shadow:0 8px 14px rgba(0,0,0,.35),inset 0 2px 4px rgba(255,255,255,.35);text-shadow:0 2px 3px rgba(0,0,0,.45)}
+.card{background:linear-gradient(180deg,var(--cd2),var(--cd));border:1px solid var(--bd);box-shadow:0 14px 24px -14px rgba(30,60,100,.45),inset 0 1px 0 rgba(255,255,255,.7)}
+.tbl{background:var(--cd2);box-shadow:0 14px 24px -16px rgba(30,60,100,.5)}
+.g.h{background:linear-gradient(180deg,var(--cd2),var(--cd))}
+.sum.t span:last-child{color:var(--ac)}
+.x{color:var(--dg)}
+.btn{background:linear-gradient(180deg,var(--cd2),var(--cd));box-shadow:0 4px 0 var(--bd),0 10px 14px -8px rgba(0,0,0,.3);transition:transform .08s}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--bd)}
+.bar{left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px));border:1px solid var(--bd);border-radius:28px;background:color-mix(in srgb,var(--cd) 80%,transparent);-webkit-backdrop-filter:blur(16px) saturate(1.6);backdrop-filter:blur(16px) saturate(1.6);box-shadow:0 18px 30px -12px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.6);padding:8px 12px}
+.bar .nm{text-align:center;font-weight:600;color:var(--tx)}
+svg.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tile,button.tile{width:44px;height:44px;border-radius:13px;border:0;padding:0;display:inline-flex;align-items:center;justify-content:center;flex:none;color:#fff;cursor:pointer;background:linear-gradient(180deg,var(--t1),var(--t2));box-shadow:0 5px 0 var(--t3),0 10px 14px -4px rgba(0,0,0,.4),inset 0 1.5px 0 rgba(255,255,255,.55);transition:transform .08s}
+.tile:active{transform:translateY(4px);box-shadow:0 1px 0 var(--t3),0 3px 6px rgba(0,0,0,.3),inset 0 1.5px 0 rgba(255,255,255,.4)}
+.tile svg{filter:drop-shadow(0 1px 1px rgba(0,0,0,.35))}
+.tile.b{--t1:#5ac8fa;--t2:#0a84ff;--t3:#0867c4}
+.tile.g{--t1:#6be585;--t2:#30b94d;--t3:#1f8a37}
+.tile.s{--t1:#adb3bb;--t2:#6e7681;--t3:#4f565e}
+.tile.o{--t1:#ffc85a;--t2:#ff9500;--t3:#c26f00}
+.tile.sm{width:30px;height:30px;border-radius:9px;box-shadow:0 3px 0 var(--t3),0 6px 8px -3px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.55)}
+.tile.sm svg{width:17px;height:17px}
+.tile.lg{width:54px;height:54px;border-radius:16px}
+.tile.lg svg{width:30px;height:30px}
+.note{font-size:12px;color:var(--mut);text-align:center;margin-top:12px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+<symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.2"/><circle cx="8" cy="17" r="2.2"/></symbol>
+<symbol id="i-trash" viewBox="0 0 24 24"><path d="M5 7h14M10 7V4.5h4V7M7 7l1 12.5h8L17 7M10.5 11v5M13.5 11v5"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2.5"/><path d="M3 10.5h18M6.5 15h4"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 19.5c.8-3.4 3.8-5 7-5s6.2 1.6 7 5"/></symbol>
+</defs></svg>
+<div id="main">
+<div style="position:relative"><h1>فاکتور</h1><button class="gear tile s sm" id="gear" aria-label="تنظیمات"><svg class="ic"><use href="#i-sliders"/></svg></button></div>
+<div class="hd" id="hd"><div class="tx"><b id="hL0"></b><span id="hL1"></span><br><span id="hL2"></span><br><span id="hL3"></span></div><div class="logo" id="logo"></div></div>
+
+<div class="card">
+ <div class="f"><i class="tile b sm"><svg class="ic"><use href="#i-user"/></svg></i><span>نام مشتری:</span><input id="cust" placeholder="اینجا بنویس…"></div>
+ <div class="f"><span>شماره مشتری:</span><b id="custNo"></b><small style="color:var(--mut)">(خودکار)</small></div>
+ <div class="sep"></div>
+ <div class="f" style="justify-content:space-between"><span>شماره فاکتور: <b id="no"></b></span><span>تاریخ: <b id="date"></b></span></div>
+</div>
+
+<div class="tbl">
+ <div class="g h"><div>عنوان</div><div>مقدار</div><div>واحد</div><div>قیمت واحد</div><div>قیمت کل</div><div></div></div>
+ <div id="rows"></div>
+</div>
+<button class="btn" id="add"><svg class="ic" style="width:18px;height:18px;vertical-align:-4px"><use href="#i-plus"/></svg> افزودن ردیف</button>
+
+<div class="card" style="padding:6px 8px">
+ <div class="sum"><span>جمع آیتم‌ها</span><span id="s1"></span></div>
+ <div class="sum"><span>تخفیف</span><span style="display:flex;align-items:center;width:45%"><input id="disc" inputmode="numeric" value="۰" style="text-align:left"> ریال</span></div>
+ <div class="sum t"><span>مبلغ قابل پرداخت</span><span id="s3"></span></div>
+</div>
+<div class="card" id="bank">
+ <div class="f"><i class="tile o sm"><svg class="ic"><use href="#i-card"/></svg></i><b>اطلاعات پرداخت</b></div>
+ <div class="f"><span>شماره کارت:</span><input id="bkCard" inputmode="numeric" placeholder="اینجا بنویس…"></div>
+ <div class="f"><span>شماره حساب:</span><input id="bkAcc" inputmode="numeric" placeholder="اینجا بنویس…"></div>
+ <div class="f"><span>شماره شبا:</span><input id="bkSheba" placeholder="IR…"></div>
+ <div class="f"><span>به نام:</span><input id="bkName" placeholder="اینجا بنویس…"></div>
+</div>
+<p class="note">برای خروجی PDF از منوی Export → PDF همین صفحه استفاده کنید. برای ویرایش هدر و لوگو از ⚙ بالای صفحه استفاده کنید.</p>
+</div>
+
+<div id="hist" class="hide"><h1>فاکتورهای قبلی</h1><div class="card" id="hl"></div></div>
+
+<div id="set" class="hide"><h1>تنظیمات</h1><div class="card"><div style="color:var(--mut);font-size:13px">متن هدر آبی</div>
+<div class="f"><input id="st0" placeholder="خط ۱ (پررنگ)"></div>
+<div class="f"><input id="st1" placeholder="خط ۲"></div>
+<div class="f"><input id="st2" placeholder="خط ۳"></div>
+<div class="f"><input id="st3" placeholder="خط ۴"></div>
+<div class="sep"></div><div style="color:var(--mut);font-size:13px">لوگو</div>
+<div class="f"><div class="logo" id="slogo" style="width:64px;height:64px;font-size:18px"></div><button class="btn" id="pick" style="margin:0">انتخاب عکس لوگو</button><button class="btn" id="rm" style="margin:0">حذف</button></div>
+<div class="f"><span>حروف لوگو (بدون عکس):</span><input id="sl" maxlength="4"></div>
+<input type="file" id="file" accept="image/*" class="hide"></div>
+<button class="btn" id="back">بازگشت به فاکتور</button></div>
+
+<div class="bar"><button class="tile b" id="hm" aria-label="تاریخچه"><svg class="ic"><use href="#i-clock"/></svg></button><div class="nm" id="nm">فاکتور جدید</div><button class="tile g lg" id="sv" aria-label="ذخیره و فاکتور بعدی"><svg class="ic"><use href="#i-plus"/></svg></button></div>
+
+<script>
+var $=function(i){return document.getElementById(i)},KEY='invoice-app-v2';
+var S={shop:{n:'فروشگاه لوازم یدکی خودرو ارمیا',m:'محمدرضا منتظری',a:'۲۰۹۲۳۸۱۹۱۱',b:'۵۰۳۰۱۳',c:'۰۳۲۴۸۶۷۹۲۷',l:'EPS'},next:1,hist:[]};
+var inv,editIdx=-1;
+function load(){try{var r=localStorage.getItem(KEY);if(r){var o=JSON.parse(r);if(o&&o.shop&&o.hist)S=o}}catch(e){}}
+function store(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function toNum(s){s=String(s||'').replace(/[۰-۹]/g,function(d){return d.charCodeAt(0)-1776}).replace(/[٠-٩]/g,function(d){return d.charCodeAt(0)-1632});s=s.replace(/[^0-9.]/g,'');return parseFloat(s)||0}
+function fa(n){return Number(n||0).toLocaleString('fa-IR')}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function today(){try{return new Date().toLocaleDateString('fa-IR-u-ca-persian',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}catch(e){return new Date().toLocaleDateString()}}
+function blank(n){var a=[];while(a.length<n)a.push({n:'',q:1,u:'عدد',p:0});return a}
+function fresh(){inv={no:S.next,date:today(),cust:'',custNo:0,disc:0,items:blank(15)};editIdx=-1}
+function custNum(){var c=inv.cust.trim();return(c&&S.custs[c])?S.custs[c]:S.nextCust}
+function head(){var s=S.shop;for(var i=0;i<4;i++){$('hL'+i).textContent=s.t[i]||''}[$('logo'),$('slogo')].forEach(function(el){if(S.logo){el.innerHTML='<img alt="" src="'+S.logo+'" style="width:100%;height:100%;object-fit:contain;border-radius:50%">';el.style.border='0'}else{el.textContent=s.l||'';el.style.border=''}el.classList.toggle('hide',!S.logo&&!s.l)})}
+function drawRows(){
+ $('rows').innerHTML=inv.items.map(function(it,i){return '<div class="g"><div><span style="color:var(--mut)">'+fa(i+1)+'-</span><input data-i="'+i+'" data-k="n" value="'+esc(it.n)+'" placeholder="عنوان"></div><div><input data-i="'+i+'" data-k="q" inputmode="numeric" value="'+fa(it.q)+'"></div><div><input data-i="'+i+'" data-k="u" value="'+esc(it.u)+'"></div><div><input data-i="'+i+'" data-k="p" inputmode="numeric" value="'+(it.p?fa(it.p):'')+'" placeholder="۰"></div><div id="t'+i+'">'+fa(it.q*it.p)+'</div><div><button class="x" data-del="'+i+'" aria-label="حذف"><svg class="ic" style="width:17px;height:17px;pointer-events:none"><use href="#i-trash"/></svg></button></div></div>'}).join('');
+ calc();
+}
+function calc(){
+ var sub=0;inv.items.forEach(function(it,i){var t=it.q*it.p;sub+=t;var e=$('t'+i);if(e)e.textContent=fa(t)});
+ var d=Math.min(inv.disc,sub);
+ $('s1').textContent=fa(sub)+' ریال';$('s3').textContent=fa(sub-d)+' ریال';
+ inv.custNo=custNum();$('custNo').textContent=fa(inv.custNo);$('no').textContent=fa(inv.no);$('date').textContent=inv.date;
+ $('nm').textContent=inv.cust||'فاکتور جدید';
+ return sub-d;
+}
+function fill(){$('cust').value=inv.cust;$('disc').value=fa(inv.disc);drawRows()}
+$('rows').addEventListener('input',function(e){var t=e.target,i=t.dataset.i;if(i===undefined)return;var k=t.dataset.k;inv.items[i][k]=(k==='n'||k==='u')?t.value:toNum(t.value);calc()});
+$('rows').addEventListener('change',function(e){var t=e.target,k=t.dataset.k;if(k==='q'||k==='p'){var v=inv.items[t.dataset.i][k];t.value=(k==='p'&&!v)?'':fa(v)}});
+$('rows').addEventListener('click',function(e){var i=e.target.dataset.del;if(i===undefined)return;inv.items.splice(i,1);while(inv.items.length<15)inv.items.push({n:'',q:1,u:'عدد',p:0});drawRows()});
+$('add').onclick=function(){inv.items.push({n:'',q:1,u:'عدد',p:0});drawRows()};
+$('cust').oninput=function(){inv.cust=this.value;calc()};
+$('disc').oninput=function(){inv.disc=toNum(this.value);calc()};
+$('disc').onchange=function(){this.value=fa(inv.disc)};
+$('gear').onclick=function(){view('s')};$('back').onclick=function(){view('m')};
+function initSettings(){
+ for(var si=0;si<4;si++)(function(i){$('st'+i).value=S.shop.t[i]||'';$('st'+i).oninput=function(){S.shop.t[i]=this.value;head();store()}})(si);
+ $('sl').value=S.shop.l||'';$('sl').oninput=function(){S.shop.l=this.value;head();store()};
+ [['bkCard','c'],['bkAcc','a'],['bkSheba','s'],['bkName','n']].forEach(function(p){var el=$(p[0]);el.value=S.shop.bank[p[1]]||'';el.oninput=function(){S.shop.bank[p[1]]=this.value;store()}});
+ $('pick').onclick=function(){$('file').click()};
+ $('rm').onclick=function(){S.logo='';head();store()};
+ $('file').onchange=function(){var f=this.files[0];if(!f)return;var r=new FileReader();r.onload=function(){var im=new Image();im.onload=function(){var k=Math.min(1,240/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);S.logo=c.toDataURL('image/png');head();store()};im.src=r.result};r.readAsDataURL(f)};
+}
+$('sv').onclick=function(){
+ var tot=calc();var b=$('nm');
+ if(!inv.items.some(function(x){return x.n||x.p})){b.textContent='ابتدا کالا وارد کنید';setTimeout(calc,1500);return}
+ if(editIdx<0)inv.date=today();var cn=inv.cust.trim();if(cn&&!S.custs[cn])S.custs[cn]=S.nextCust++;inv.custNo=cn?S.custs[cn]:0;var rec=JSON.parse(JSON.stringify(inv));rec.total=tot;rec.items=rec.items.filter(function(x){return x.n||x.p});
+ if(editIdx>=0)S.hist[editIdx]=rec;else{S.hist.unshift(rec);S.next++}
+ store();b.textContent='✓ ذخیره شد';setTimeout(function(){fresh();fill()},900);
+};
+function view(v){$('main').classList.toggle('hide',v!=='m');$('hist').classList.toggle('hide',v!=='h');$('set').classList.toggle('hide',v!=='s')}
+$('hm').onclick=function(){var open=!$('hist').classList.contains('hide');if(open){view('m');return}
+ $('hl').innerHTML=S.hist.length?S.hist.map(function(h,i){return '<div class="row"><div><b>فاکتور '+fa(h.no)+'</b> · '+esc(h.cust||'بدون نام')+'<br><small>'+h.date+' · '+fa(h.total)+' ریال</small></div><button data-v="'+i+'">باز کردن</button></div>'}).join(''):'<p style="color:var(--mut)">هنوز فاکتوری ذخیره نشده.</p>';view('h')};
+$('hl').addEventListener('click',function(e){var i=e.target.dataset.v;if(i===undefined)return;inv=JSON.parse(JSON.stringify(S.hist[i]));editIdx=+i;while(inv.items.length<15)inv.items.push({n:'',q:1,u:'عدد',p:0});view('m');fill()});
+function migrate(){var s=S.shop;if(!s.t)s.t=['فروشگاه لوازم یدکی خودرو ارمیا','مدیریت: '+(s.m||''),'کد شناسه ملی: '+(s.a||'')+'   کد رسته صنفی: '+(s.b||''),'کد شناسه صنفی: '+(s.c||'')];if(!s.bank)s.bank={c:'',a:'',s:'',n:''};if(!S.custs)S.custs={};if(!S.nextCust)S.nextCust=1;if(S.logo==null)S.logo=''}
+document.addEventListener('visibilitychange',function(){if(!document.hidden&&editIdx<0){inv.date=today();calc()}});
+load();migrate();initSettings();head();fresh();fill();
+</script>
+</body>
+</html>
